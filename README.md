@@ -36,7 +36,7 @@ art, comics, hardware designs, and any future medium we invent.
 - **Commercial use:** The Populace (individuals, non-profits, governments, <100 FTE / <$1M revenue) are free. Mega-corporations ($100M+ revenue) must follow Corporate Obligations.
 - **Attested-mutation clause:** every self-modification is measured into a firmware PCR (or equivalent audit log) — never silently applied
 - **SPDX-Identifier:** `WaefreBeorn-Umbrella-3.0`
-- **Contact:** waefrebeorn@waefrebeorn.org
+- **Contact:** waefrebeorn@gmail.com
 
 ## Using the license
 
