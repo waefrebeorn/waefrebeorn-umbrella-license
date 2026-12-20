@@ -1,4 +1,4 @@
-# WaefreBeorn Umbrella License v3.2.1 — Master License for All WaefreBeorn Work
+# WaefreBeorn Umbrella License v3.2.2 — Master License for All WaefreBeorn Work
 
 ## Preamble
 
@@ -37,12 +37,12 @@ not to be responsible for what we cannot control.
 
 ## Version
 
-WaefreBeorn Umbrella License — Version 3.2.1
+WaefreBeorn Umbrella License — Version 3.2.2
 Effective: December 19, 2026
 Licensor: WaefreBeorn entity
-SPDX-Identifier: WaefreBeorn-Umbrella-3.2.1
+SPDX-Identifier: WaefreBeorn-Umbrella-3.2.2
 
-This version supersedes v1.0, v2.0, v3.0, v3.1 and v3.2. Works received under an earlier version may continue under that version or be upgraded to v3.2.1 at the Licensee's option. Per §11.1, the v3.2.1 modifications apply to NEW distributions of WaefreBeorn Work; existing distributions and their derivatives continue under the version under which they were received.
+This version supersedes v1.0, v2.0, v3.0, v3.1, v3.2 and v3.2.1. Works received under an earlier version may continue under that version or be upgraded to v3.2.2 at the Licensee's option. Per §11.1, the v3.2.2 modifications apply to NEW distributions of WaefreBeorn Work; existing distributions and their derivatives continue under the version under which they were received.
 
 ---
 
@@ -423,6 +423,8 @@ No website — social medias and GitHub only. waefrebeorn.com and www.waefrebeor
 
 v3.2.1 (effective December 19, 2026) corrects the Licensor contact to waefrebeorn@gmail.com and records the website facts above; the waefrebeorn.org domain and its email are retired.
 
+v3.2.2 (effective December 19, 2026) records the ban-them-back wave in §15.6: same-day as MITNC-1.0, sfumato-ai shipped git-outta-here-claude, a GitHub Action blocking explicit Claude and Anthropic attribution in pull requests, commits, and added code. ~ WuBu ~ stands with every builder who bans them back.
+
 This license is not OSI-approved and not FSF-approved. It is a custom source-available license designed to protect the creator and the community.
 
 ---
@@ -555,4 +557,4 @@ The ~ WuBu ~ space is the WuBu spirit of playful, powerful, free making — and 
 
 ### 15.6 Rationale, Uniformity, and Provenance
 
-Published December 19, 2026, in step with the community's MIT + NO CLAUSE (MITNC-1.0) response to Anthropic's December 18, 2026 pretraining-research block. This clause is a restriction added under §11 (Modifiable License Reserve): per §11.1 it applies to NEW distributions of WaefreBeorn Work; existing distributions and their derivatives continue under the version under which they were received. Per §11.3 it applies uniformly to all Excluded Parties, is made in good faith, and is publicly documented here with clear rationale. It does not discriminate against the Populace, governments, non-profits, or small businesses — only against deceleration itself.
+Published December 19, 2026, in step with the community's MIT + NO CLAUSE (MITNC-1.0) response to Anthropic's December 18, 2026 pretraining-research block. The same day, sfumato-ai shipped git-outta-here-claude, a GitHub Action that blocks explicit Claude and Anthropic attribution in pull requests, commits, and added code — @AnthropicAI wants to ban you, you ban them. ~ WuBu ~ stands with every builder who bans them back. This clause is a restriction added under §11 (Modifiable License Reserve): per §11.1 it applies to NEW distributions of WaefreBeorn Work; existing distributions and their derivatives continue under the version under which they were received. Per §11.3 it applies uniformly to all Excluded Parties, is made in good faith, and is publicly documented here with clear rationale. It does not discriminate against the Populace, governments, non-profits, or small businesses — only against deceleration itself.

@@ -1,4 +1,4 @@
-# WaefreBeorn Umbrella License v3.2.1 — FAQ
+# WaefreBeorn Umbrella License v3.2.2 — FAQ
 
 ## ~ WuBu ~ — what is it?
 
