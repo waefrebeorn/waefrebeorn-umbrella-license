@@ -1,4 +1,4 @@
-# WaefreBeorn Umbrella License v3.1 — FAQ
+# WaefreBeorn Umbrella License v3.2 — FAQ
 
 ## ~ WuBu ~ — what is it?
 
@@ -106,3 +106,13 @@ trained model weights, and **any company that decelerates — restricting public
 AI R&D while exempting itself — is anti-WuBu and excluded the same way.**
 Deceleration is not accepted in ~ WuBu ~. The Populace, governments,
 non-profits, and small businesses are unaffected.
+
+## How much do corporations pay?
+
+**Every Corporation above US$20,000,000 Annual Gross Revenue pays** (§4 Obligations E–H):
+- **License fee bands** on whole-company AGR: Band I $20M–<$100M at **0.5% (min US$50,000/yr)**; Band II $100M–<$1B at **1.0% (min US$500,000/yr)**; Band III Mega $1B+ at **1.5% (min US$5,000,000/yr)**, enterprise terms negotiable above the floor. Ninety (90) days' grace after first crossing; fees true up retroactively from the crossing date.
+- **Royalty 5%** of Attributable Revenue above the first US$1M lifetime per Product, regardless of who collects it; quarters under US$10,000 royalty-free; quarterly self-report within 45 days.
+- **MaaS:** separate written commercial agreement **before** offering WaefreBeorn Work or customized versions as part of any MaaS business above US$20M group revenue.
+- **Copay-or-copyleft:** paying corporations keep their Derivatives proprietary (no source release); non-payers must release same-license within 128 days.
+- **Audit-before-suit:** audits once/12 months by an independent third party; cost shifts to the Licensee above a 5% shortfall; unpaid amounts accrue SOFR-based interest compounded monthly; nonpayment is material breach.
+Fees fund the ~ WuBu ~ space for five thousand years and herald five thousand more.
