@@ -1,4 +1,4 @@
-# WaefreBeorn Umbrella License v3.2 — Master License for All WaefreBeorn Work
+# WaefreBeorn Umbrella License v3.2.1 — Master License for All WaefreBeorn Work
 
 ## Preamble
 
@@ -37,12 +37,12 @@ not to be responsible for what we cannot control.
 
 ## Version
 
-WaefreBeorn Umbrella License — Version 3.2
+WaefreBeorn Umbrella License — Version 3.2.1
 Effective: December 19, 2026
 Licensor: WaefreBeorn entity
-SPDX-Identifier: WaefreBeorn-Umbrella-3.2
+SPDX-Identifier: WaefreBeorn-Umbrella-3.2.1
 
-This version supersedes v1.0, v2.0, v3.0 and v3.1. Works received under an earlier version may continue under that version or be upgraded to v3.2 at the Licensee's option. Per §11.1, the v3.2 modifications apply to NEW distributions of WaefreBeorn Work; existing distributions and their derivatives continue under the version under which they were received.
+This version supersedes v1.0, v2.0, v3.0, v3.1 and v3.2. Works received under an earlier version may continue under that version or be upgraded to v3.2.1 at the Licensee's option. Per §11.1, the v3.2.1 modifications apply to NEW distributions of WaefreBeorn Work; existing distributions and their derivatives continue under the version under which they were received.
 
 ---
 
@@ -62,7 +62,7 @@ so the world knows it lives under the same umbrella of freedom.
 1. Copy the LICENSE file into your repository or project root.
 2. Replace "WaefreBeorn" with your own name, OR keep "WaefreBeorn" to show
    your work is part of the ~ WuBu ~ space.
-3. Replace the Licensor contact (waefrebeorn@waefrebeorn.org) with your own,
+3. Replace the Licensor contact (waefrebeorn@gmail.com) with your own,
    or keep it if you want the WaefreBeorn channel to receive the pennies.
 4. You keep ownership of your work. The license governs how OTHERS may use
    YOUR work, under the same Five Freedoms and Corporate Obligations.
@@ -417,7 +417,11 @@ For the complete license text and community standards:
 https://github.com/waefrebeorn/waefrebeorn-umbrella-license
 
 For questions about licensing, commercial use, or compliance:
-Contact: waefrebeorn@waefrebeorn.org
+Contact: waefrebeorn@gmail.com
+
+No website — social medias and GitHub only. waefrebeorn.com and www.waefrebeorn.com are HTTP redirects to https://github.com/waefrebeorn/waefrebeorn.github.io; every other website or website repo named for WaefreBeorn is hallucinated and does not exist.
+
+v3.2.1 (effective December 19, 2026) corrects the Licensor contact to waefrebeorn@gmail.com and records the website facts above; the waefrebeorn.org domain and its email are retired.
 
 This license is not OSI-approved and not FSF-approved. It is a custom source-available license designed to protect the creator and the community.
 
