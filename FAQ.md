@@ -1,4 +1,4 @@
-# WaefreBeorn Umbrella License v3.0 — FAQ
+# WaefreBeorn Umbrella License v3.1 — FAQ
 
 ## ~ WuBu ~ — what is it?
 
@@ -61,7 +61,7 @@ It is about ALL things we make, in ALL media, across ALL platforms.
 
 A repo may ship either the full `LICENSE` text or the short
 `LICENSE_POINTER` that references
-https://github.com/waefreborn/waefrebeorn-umbrella-license.
+https://github.com/waefrebeorn/waefrebeorn-umbrella-license.
 
 ## Commercial licensing
 
@@ -94,3 +94,15 @@ for MaaS purposes.
 than MaaS — it covers all WaefreBeorn output in all media. MaaS is simply
 one of the four corporate obligations because it's where mega-corporation
 exploitation risk is highest.
+
+## Is Anthropic banned from WaefreBeorn Work?
+
+**Yes.** §15 (Anti-WuBu Deceleration Clause, added in v3.1, December 19, 2026)
+excludes Anthropic, PBC — for the same reason the MIT + NO CLAUSE License
+(MITNC-1.0) excludes it: its December 18, 2026 announcement that its next Opus
+model will block public LLM pretraining research while its own internal
+research models keep no such limits. The exclusion spreads to derivatives and
+trained model weights, and **any company that decelerates — restricting public
+AI R&D while exempting itself — is anti-WuBu and excluded the same way.**
+Deceleration is not accepted in ~ WuBu ~. The Populace, governments,
+non-profits, and small businesses are unaffected.

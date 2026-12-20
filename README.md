@@ -1,6 +1,6 @@
-# WaefreBeorn Umbrella License v3.0
+# WaefreBeorn Umbrella License v3.1
 
-Canonical home of the **WaefreBeorn Umbrella License v3.0**, the source-available
+Canonical home of the **WaefreBeorn Umbrella License v3.1**, the source-available
 license governing all WaefreBeorn projects — AGI operating systems, native C11
 inference engines, video editors, office suites, AI agents, creative works,
 firmware, and all associated tool repos.
@@ -26,16 +26,17 @@ art, comics, hardware designs, and any future medium we invent.
 
 | File                 | Description                                                        |
 |----------------------|-------------------------------------------------------------------|
-| `LICENSE`            | Canonical WaefreBeorn Umbrella License v3.0 full text              |
+| `LICENSE`            | Canonical WaefreBeorn Umbrella License v3.1 full text              |
 | `LICENSE_POINTER`    | The one-paragraph pointer other repos may use instead of the full text |
 | `FAQ.md`             | Frequently-asked questions (commercial use, compliance, …)       |
 
 ## Quick reference
 
 - **Type:** custom source-available (NOT OSI / NOT FSF approved)
+- **Excluded Parties (§15):** Anthropic, PBC and any decelerator company — "anti-WuBu," deceleration is not accepted in ~ WuBu ~ (v3.1, Dec 19 2026, alongside MITNC-1.0)
 - **Commercial use:** The Populace (individuals, non-profits, governments, <100 FTE / <$1M revenue) are free. Mega-corporations ($100M+ revenue) must follow Corporate Obligations.
 - **Attested-mutation clause:** every self-modification is measured into a firmware PCR (or equivalent audit log) — never silently applied
-- **SPDX-Identifier:** `WaefreBeorn-Umbrella-3.0`
+- **SPDX-Identifier:** `WaefreBeorn-Umbrella-3.1`
 - **Contact:** waefrebeorn@gmail.com
 
 ## Using the license
@@ -45,13 +46,13 @@ art, comics, hardware designs, and any future medium we invent.
 FetchContent_Declare(
   waefrebeorn-license
   GIT_REPOSITORY https://github.com/waefrebeorn/waefrebeorn-umbrella-license.git
-  GIT_TAG        v3.0.0
+  GIT_TAG        v3.1.0
 )
 ```
 
 or in a repo, `LICENSE`:
 ```
-SPDX-License-Identifier: WaefreBeorn-Umbrella-3.0
+SPDX-License-Identifier: WaefreBeorn-Umbrella-3.1
 ```
 
 ## The Five Freedoms (Populace)

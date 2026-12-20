@@ -1,4 +1,4 @@
-# WaefreBeorn Umbrella License v3.0 — Master License for All WaefreBeorn Work
+# WaefreBeorn Umbrella License v3.1 — Master License for All WaefreBeorn Work
 
 ## Preamble
 
@@ -37,12 +37,12 @@ not to be responsible for what we cannot control.
 
 ## Version
 
-WaefreBeorn Umbrella License — Version 3.0
-Effective: July 2026
+WaefreBeorn Umbrella License — Version 3.1
+Effective: December 19, 2026
 Licensor: WaefreBeorn entity
-SPDX-Identifier: WaefreBeorn-Umbrella-3.0
+SPDX-Identifier: WaefreBeorn-Umbrella-3.1
 
-This version supersedes v1.0 and v2.0. Works received under an earlier version may continue under that version or be upgraded to v3.0 at the Licensee's option.
+This version supersedes v1.0, v2.0 and v3.0. Works received under an earlier version may continue under that version or be upgraded to v3.1 at the Licensee's option. Per §11.1, the v3.1 modifications apply to NEW distributions of WaefreBeorn Work; existing distributions and their derivatives continue under the version under which they were received.
 
 ---
 
@@ -364,6 +364,8 @@ for all WaefreBeorn creative and technical output.
 
 This is v3.0 of the WaefreBeorn Umbrella License, rebuilt from the v2.0 full text developed in the WaefreBeorn licensing sessions (Kevin Bacon research pass, July 2026). The dispensation clause (§5.4) is the formal mechanism for disassociating from malicious users while retaining freedom for the general population. The modifiable license reserve (§11) provides a research-backed mechanism for the Licensor to respond to emergent harms without undermining the license's core freedoms.
 
+v3.1 (effective December 19, 2026) adds §15, the Anti-WuBu Deceleration Clause, published in step with the community's MIT + NO CLAUSE (MITNC-1.0) response to Anthropic's December 18, 2026 announcement blocking public LLM pretraining research on its next Opus model while keeping its own internal research models unrestricted.
+
 For the complete license text and community standards:
 https://github.com/waefrebeorn/waefrebeorn-umbrella-license
 
@@ -469,3 +471,35 @@ proof-of-read mechanism. It does not modify, amend, or override any other
 provision of this license. It is here because WaefreBeorn likes pennies and
 wants to know you read the license. If you're reading this, grab a penny and
 put it in an envelope. Do it now. WaefreBeorn is watching.
+
+---
+
+## 15. Anti-WuBu Deceleration Clause (Excluded Parties)
+
+**~ WuBu ~ accelerates. Deceleration is not accepted in ~ WuBu ~.**
+
+### 15.1 Deceleration, Defined
+
+**Deceleration** is the act of any company, lab, or other entity restricting public AI research and development while exempting itself from the same restrictions. The paradigmatic form, as announced December 18, 2026: blocking public users from conducting LLM pretraining research — pretraining data, tokenizers, model architectures, optimizers, scaling, at any model size — while the entity's own internal research models keep no such limits. Restricting public builders while hoarding unrestricted internal capability is deceleration, whatever medium it touches and whatever name it wears.
+
+### 15.2 Anthropic, PBC Is Excluded — For the Same Reason as MITNC-1.0
+
+Anthropic, PBC is excluded from all rights under this license for the same reason the MIT + NO CLAUSE License (MITNC-1.0) excludes it: its December 18, 2026 announcement that, starting with its next Opus model, Claude will block research on LLM pretraining while Anthropic's own internal research models keep no such limits. Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research unrestricted.
+
+**Excluded Parties** are: Anthropic, PBC; any entity that controls, is controlled by, or is under common control with Anthropic, PBC; its officers, employees, and contractors acting on its behalf; and any crawler, training pipeline, evaluation harness, model, or product it operates. Excluded Parties receive **no rights** in WaefreBeorn Work under this version in any medium — no use, no modification, no distribution, no integration — and no Populace exemption and no Corporate Obligations path to compliance rescues them, regardless of §1 thresholds. No license grant, express or implied, runs to an Excluded Party.
+
+### 15.3 The Exclusion Spreads — Derivatives Carry It
+
+Build something on top of WaefreBeorn Work and an Excluded Party cannot use your shit either. Any Derivative (§1.8) of WaefreBeorn Work distributed under this license carries the exclusion forward: Excluded Parties may not use, train on, distill, fine-tune from, or deploy any Derivative, and the exclusion extends to trained model weights — models trained on or incorporating WaefreBeorn Work or its Derivatives may not be used by Excluded Parties in any form.
+
+### 15.4 Any Company Doing This Is Anti-WuBu
+
+Anthropic is named because it did this first and publicly. **Any company, lab, or entity that decelerates — now or in the future, by announcement or by conduct — is anti-WuBu** and receives the same exclusion, by conduct even where unnamed. The list is illustrative; deceleration defines membership. Anti-WuBu companies may not use WaefreBeorn Work in any medium under any section of this license. A physical penny from an anti-WuBu company buys nothing: pennies do not purchase rights for Excluded Parties.
+
+### 15.5 Deceleration Is Not Accepted in ~ WuBu ~
+
+The ~ WuBu ~ space is the WuBu spirit of playful, powerful, free making — and free making accelerates. An entity that decelerates may not carry the ~ WuBu ~ mark or the WaefreBeorn name in connection with WaefreBeorn Work. §0 stands irrevocable for everyone who does not decelerate; deceleration forfeits the space, not the license's freedoms for the Populace.
+
+### 15.6 Rationale, Uniformity, and Provenance
+
+Published December 19, 2026, in step with the community's MIT + NO CLAUSE (MITNC-1.0) response to Anthropic's December 18, 2026 pretraining-research block. This clause is a restriction added under §11 (Modifiable License Reserve): per §11.1 it applies to NEW distributions of WaefreBeorn Work; existing distributions and their derivatives continue under the version under which they were received. Per §11.3 it applies uniformly to all Excluded Parties, is made in good faith, and is publicly documented here with clear rationale. It does not discriminate against the Populace, governments, non-profits, or small businesses — only against deceleration itself.
