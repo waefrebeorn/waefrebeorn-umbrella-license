@@ -1,6 +1,6 @@
-# WaefreBeorn Umbrella License v3.2.2
+# WaefreBeorn Umbrella License v3.3
 
-Canonical home of the **WaefreBeorn Umbrella License v3.2.2**, the source-available
+Canonical home of the **WaefreBeorn Umbrella License v3.3**, the source-available
 license governing all WaefreBeorn projects — AGI operating systems, native C11
 inference engines, video editors, office suites, AI agents, creative works,
 firmware, and all associated tool repos.
@@ -26,7 +26,7 @@ art, comics, hardware designs, and any future medium we invent.
 
 | File                 | Description                                                        |
 |----------------------|-------------------------------------------------------------------|
-| `LICENSE`            | Canonical WaefreBeorn Umbrella License v3.2.2 full text              |
+| `LICENSE`            | Canonical WaefreBeorn Umbrella License v3.3 full text              |
 | `LICENSE_POINTER`    | The one-paragraph pointer other repos may use instead of the full text |
 | `FAQ.md`             | Frequently-asked questions (commercial use, compliance, …)       |
 
@@ -37,7 +37,7 @@ art, comics, hardware designs, and any future medium we invent.
 - **Payments (§4):** free below US$20M AGR (usual people + small businesses left alone); every Corporation above pays license-before-use band fees 0.5%/1.0%/1.5% of AGR with floors + 5% royalty on Attributable Revenue above $1M/Product + MaaS agreement-before-offering; audit-before-suit, SOFR interest
 - **Commercial use:** The Populace and Small Businesses (below US$20M AGR) are free — left alone entirely. Every Corporation above US$20M AGR pays: band fees 0.5%/1.0%/1.5% of AGR with floors, 5% royalty on Attributable Revenue above $1M/Product, MaaS agreement-before-offering; Mega-corporations ($1B+) negotiate enterprise terms above the floor.
 - **Attested-mutation clause:** every self-modification is measured into a firmware PCR (or equivalent audit log) — never silently applied
-- **SPDX-Identifier:** `WaefreBeorn-Umbrella-3.2.2`
+- **SPDX-Identifier:** `WaefreBeorn-Umbrella-3.3`
 - **Contact:** waefrebeorn@gmail.com
 
 ## Using the license
@@ -47,13 +47,13 @@ art, comics, hardware designs, and any future medium we invent.
 FetchContent_Declare(
   waefrebeorn-license
   GIT_REPOSITORY https://github.com/waefrebeorn/waefrebeorn-umbrella-license.git
-  GIT_TAG        v3.2.2
+  GIT_TAG        v3.3
 )
 ```
 
 or in a repo, `LICENSE`:
 ```
-SPDX-License-Identifier: WaefreBeorn-Umbrella-3.2.2
+SPDX-License-Identifier: WaefreBeorn-Umbrella-3.3
 ```
 
 ## The Five Freedoms (Populace)
